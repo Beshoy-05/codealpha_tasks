@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EventRegistration.API/EventRegistration.API.csproj" />
+    <Project Path="src/EventRegistration.Application/EventRegistration.Application.csproj" />
+    <Project Path="src/EventRegistration.Domain/EventRegistration.Domain.csproj" />
+    <Project Path="src/EventRegistration.Infrastructure/EventRegistration.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EventRegistration.IntegrationTests/EventRegistration.IntegrationTests.csproj" />
+    <Project Path="tests/EventRegistration.UnitTests/EventRegistration.UnitTests.csproj" />
+  </Folder>
+</Solution>
